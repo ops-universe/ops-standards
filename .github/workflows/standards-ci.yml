@@ -24,3 +24,5 @@ jobs:
         run: |
           .venv/bin/python tools/validate_catalog.py
           .venv/bin/python -m unittest discover -s tests -p 'test_catalog.py' -v
+      - name: Validate product palette contrast
+        run: .venv/bin/python -m unittest discover -s tests -p 'test_catalog_palettes.py' -v
