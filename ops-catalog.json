@@ -833,7 +833,7 @@
       "tagline": "Navigate with controlled intent.",
       "brandPalette": {
         "lightBackground": "#f8faef",
-        "lightAccent": "#697e1b",
+        "lightAccent": "#647819",
         "darkBackground": "#282d16",
         "darkAccent": "#daeb98",
         "status": "proposed"
@@ -1759,7 +1759,7 @@
       "tagline": "Deploy intelligence near the source.",
       "brandPalette": {
         "lightBackground": "#fafaef",
-        "lightAccent": "#7e7e1b",
+        "lightAccent": "#757519",
         "darkBackground": "#2d2d16",
         "darkAccent": "#ebeb98",
         "status": "proposed"
@@ -2303,7 +2303,7 @@
       "tagline": "Make risk visible before action.",
       "brandPalette": {
         "lightBackground": "#f7faef",
-        "lightAccent": "#5d7e1b",
+        "lightAccent": "#5b7b1a",
         "darkBackground": "#252d16",
         "darkAccent": "#cfeb98",
         "status": "proposed"
@@ -3228,7 +3228,7 @@
       "tagline": "Discover trusted artifacts.",
       "brandPalette": {
         "lightBackground": "#f9faef",
-        "lightAccent": "#717e1b",
+        "lightAccent": "#6b7719",
         "darkBackground": "#2a2d16",
         "darkAccent": "#e1eb98",
         "status": "proposed"
