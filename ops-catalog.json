@@ -537,11 +537,11 @@
         "lightAccent": "#1f1b7e",
         "darkBackground": "#17162d",
         "darkAccent": "#9c98eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable agentOps capability for AI engineering teams.",
       "functionalScope": [
         "Agent lifecycle, task execution and cancellation"
@@ -569,7 +569,7 @@
         }
       ],
       "priority": "P1",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -595,10 +595,12 @@
       "websiteUrl": "https://ops-universe.github.io/agentOps/",
       "documentationUrl": "https://github.com/ops-universe/agentOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -616,7 +618,7 @@
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable harnessOps capability for AI engineering teams.",
       "functionalScope": [
         "Execution envelopes, budgets and deterministic harnesses"
@@ -650,7 +652,7 @@
         }
       ],
       "priority": "P1",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -676,10 +678,12 @@
       "websiteUrl": "https://ops-universe.github.io/harnessOps/",
       "documentationUrl": "https://github.com/ops-universe/harnessOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -693,11 +697,11 @@
         "lightAccent": "#1b7e59",
         "darkBackground": "#162d24",
         "darkAccent": "#98ebcc",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable sandboxOps capability for AI engineering teams.",
       "functionalScope": [
         "Isolated execution, filesystem and resource enforcement"
@@ -718,7 +722,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -744,10 +748,12 @@
       "websiteUrl": "https://ops-universe.github.io/sandboxOps/",
       "documentationUrl": "https://github.com/ops-universe/sandboxOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -761,11 +767,11 @@
         "lightAccent": "#761b7e",
         "darkBackground": "#2b162d",
         "darkAccent": "#e598eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable a2aOps capability for AI engineering teams.",
       "functionalScope": [
         "Agent-to-agent protocol adapters and delegation envelopes"
@@ -793,7 +799,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -819,10 +825,12 @@
       "websiteUrl": "https://ops-universe.github.io/a2aOps/",
       "documentationUrl": "https://github.com/ops-universe/a2aOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -836,11 +844,11 @@
         "lightAccent": "#647819",
         "darkBackground": "#282d16",
         "darkAccent": "#daeb98",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable browserOps capability for AI engineering teams.",
       "functionalScope": [
         "Browser automation, bounded sessions and action evidence"
@@ -868,7 +876,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -894,10 +902,12 @@
       "websiteUrl": "https://ops-universe.github.io/browserOps/",
       "documentationUrl": "https://github.com/ops-universe/browserOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -911,11 +921,11 @@
         "lightAccent": "#1b4c7e",
         "darkBackground": "#16212d",
         "darkAccent": "#98c2eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable skillOps capability for AI engineering teams.",
       "functionalScope": [
         "Skill manifests, discovery and versioned invocation contracts"
@@ -936,7 +946,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -962,10 +972,12 @@
       "websiteUrl": "https://ops-universe.github.io/skillOps/",
       "documentationUrl": "https://github.com/ops-universe/skillOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -979,11 +991,11 @@
         "lightAccent": "#7e1b2f",
         "darkBackground": "#2d161a",
         "darkAccent": "#eb98a9",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable humanOps capability for AI engineering teams.",
       "functionalScope": [
         "Human review queues, escalation and reviewer evidence"
@@ -1011,7 +1023,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1037,10 +1049,12 @@
       "websiteUrl": "https://ops-universe.github.io/humanOps/",
       "documentationUrl": "https://github.com/ops-universe/humanOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1054,11 +1068,11 @@
         "lightAccent": "#1b7e23",
         "darkBackground": "#162d18",
         "darkAccent": "#98eb9f",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable contextOps capability for AI engineering teams.",
       "functionalScope": [
         "Context assembly, ordering, budgets and provenance"
@@ -1086,7 +1100,7 @@
         }
       ],
       "priority": "P1",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1112,10 +1126,12 @@
       "websiteUrl": "https://ops-universe.github.io/contextOps/",
       "documentationUrl": "https://github.com/ops-universe/contextOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1129,11 +1145,11 @@
         "lightAccent": "#401b7e",
         "darkBackground": "#1e162d",
         "darkAccent": "#b898eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable memoryOps capability for AI engineering teams.",
       "functionalScope": [
         "Scoped memory persistence, retrieval and expiry"
@@ -1154,7 +1170,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1180,10 +1196,12 @@
       "websiteUrl": "https://ops-universe.github.io/memoryOps/",
       "documentationUrl": "https://github.com/ops-universe/memoryOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1197,11 +1215,11 @@
         "lightAccent": "#7e5d1b",
         "darkBackground": "#2d2516",
         "darkAccent": "#ebd098",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable promptOps capability for AI engineering teams.",
       "functionalScope": [
         "Prompt templates, versioning, variables and rendering"
@@ -1222,7 +1240,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1248,10 +1266,12 @@
       "websiteUrl": "https://ops-universe.github.io/promptOps/",
       "documentationUrl": "https://github.com/ops-universe/promptOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1265,11 +1285,11 @@
         "lightAccent": "#1b7e7a",
         "darkBackground": "#162d2c",
         "darkAccent": "#98ebe8",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable knowledgeOps capability for AI engineering teams.",
       "functionalScope": [
         "Knowledge graphs, entity relations and source lineage"
@@ -1290,7 +1310,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1316,10 +1336,12 @@
       "websiteUrl": "https://ops-universe.github.io/knowledgeOps/",
       "documentationUrl": "https://github.com/ops-universe/knowledgeOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1333,11 +1355,11 @@
         "lightAccent": "#7e1b65",
         "darkBackground": "#2d1627",
         "darkAccent": "#eb98d6",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable vectorOps capability for AI engineering teams.",
       "functionalScope": [
         "Vector index adapters, similarity and metadata filters"
@@ -1358,7 +1380,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1384,10 +1406,12 @@
       "websiteUrl": "https://ops-universe.github.io/vectorOps/",
       "documentationUrl": "https://github.com/ops-universe/vectorOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1405,7 +1429,7 @@
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable documentOps capability for AI engineering teams.",
       "functionalScope": [
         "Parsing, layout extraction and document normalization"
@@ -1426,7 +1450,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1452,10 +1476,12 @@
       "websiteUrl": "https://ops-universe.github.io/documentOps/",
       "documentationUrl": "https://github.com/ops-universe/documentOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1469,11 +1495,11 @@
         "lightAccent": "#1b2b7e",
         "darkBackground": "#16192d",
         "darkAccent": "#98a6eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable modelOps capability for AI engineering teams.",
       "functionalScope": [
         "Model metadata, capability registry and selection constraints"
@@ -1494,7 +1520,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1520,10 +1546,12 @@
       "websiteUrl": "https://ops-universe.github.io/modelOps/",
       "documentationUrl": "https://github.com/ops-universe/modelOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1537,11 +1565,11 @@
         "lightAccent": "#7e271b",
         "darkBackground": "#2d1916",
         "darkAccent": "#eba398",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable inferenceOps capability for AI engineering teams.",
       "functionalScope": [
         "Inference adapter contracts, batching and serving health"
@@ -1569,7 +1597,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1595,10 +1623,12 @@
       "websiteUrl": "https://ops-universe.github.io/inferenceOps/",
       "documentationUrl": "https://github.com/ops-universe/inferenceOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1612,11 +1642,11 @@
         "lightAccent": "#1b7e45",
         "darkBackground": "#162d1f",
         "darkAccent": "#98ebbb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable fineTuneOps capability for AI engineering teams.",
       "functionalScope": [
         "Fine-tuning job contracts, dataset provenance and artifacts"
@@ -1644,7 +1674,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1670,10 +1700,12 @@
       "websiteUrl": "https://ops-universe.github.io/fineTuneOps/",
       "documentationUrl": "https://github.com/ops-universe/fineTuneOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1687,11 +1719,11 @@
         "lightAccent": "#621b7e",
         "darkBackground": "#26162d",
         "darkAccent": "#d398eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable localOps capability for AI engineering teams.",
       "functionalScope": [
         "Local model runtime adapters and device constraints"
@@ -1719,7 +1751,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1745,10 +1777,12 @@
       "websiteUrl": "https://ops-universe.github.io/localOps/",
       "documentationUrl": "https://github.com/ops-universe/localOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1762,11 +1796,11 @@
         "lightAccent": "#757519",
         "darkBackground": "#2d2d16",
         "darkAccent": "#ebeb98",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable edgeOps capability for AI engineering teams.",
       "functionalScope": [
         "Edge packaging, connectivity and device rollout contracts"
@@ -1787,7 +1821,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1813,10 +1847,12 @@
       "websiteUrl": "https://ops-universe.github.io/edgeOps/",
       "documentationUrl": "https://github.com/ops-universe/edgeOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1830,11 +1866,11 @@
         "lightAccent": "#1b617e",
         "darkBackground": "#16262d",
         "darkAccent": "#98d3eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable gpuOps capability for AI engineering teams.",
       "functionalScope": [
         "Accelerator inventory, quotas and scheduling adapters"
@@ -1855,7 +1891,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1881,10 +1917,12 @@
       "websiteUrl": "https://ops-universe.github.io/gpuOps/",
       "documentationUrl": "https://github.com/ops-universe/gpuOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1898,11 +1936,11 @@
         "lightAccent": "#7e1b44",
         "darkBackground": "#2d161f",
         "darkAccent": "#eb98bb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable cacheOps capability for AI engineering teams.",
       "functionalScope": [
         "Cache keys, invalidation and tenant-aware reuse"
@@ -1923,7 +1961,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -1949,10 +1987,12 @@
       "websiteUrl": "https://ops-universe.github.io/cacheOps/",
       "documentationUrl": "https://github.com/ops-universe/cacheOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -1966,11 +2006,11 @@
         "lightAccent": "#277e1b",
         "darkBackground": "#182d16",
         "darkAccent": "#a2eb98",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable securityOps capability for AI engineering teams.",
       "functionalScope": [
         "Threat modeling, security control inventory and findings"
@@ -1991,7 +2031,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2017,10 +2057,12 @@
       "websiteUrl": "https://ops-universe.github.io/securityOps/",
       "documentationUrl": "https://github.com/ops-universe/securityOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2034,11 +2076,11 @@
         "lightAccent": "#2c1b7e",
         "darkBackground": "#1a162d",
         "darkAccent": "#a698eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable policyOps capability for AI engineering teams.",
       "functionalScope": [
         "Policy authoring, versioning and decision contracts"
@@ -2059,7 +2101,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2085,10 +2127,12 @@
       "websiteUrl": "https://ops-universe.github.io/policyOps/",
       "documentationUrl": "https://github.com/ops-universe/policyOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2102,11 +2146,11 @@
         "lightAccent": "#7e491b",
         "darkBackground": "#2d2016",
         "darkAccent": "#ebbf98",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable identityOps capability for AI engineering teams.",
       "functionalScope": [
         "Principal, service identity and delegation adapters"
@@ -2127,7 +2171,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2153,10 +2197,12 @@
       "websiteUrl": "https://ops-universe.github.io/identityOps/",
       "documentationUrl": "https://github.com/ops-universe/identityOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2170,11 +2216,11 @@
         "lightAccent": "#1b7e66",
         "darkBackground": "#162d27",
         "darkAccent": "#98ebd7",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable privacyOps capability for AI engineering teams.",
       "functionalScope": [
         "Data classification, redaction and retention controls"
@@ -2195,7 +2241,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2221,10 +2267,12 @@
       "websiteUrl": "https://ops-universe.github.io/privacyOps/",
       "documentationUrl": "https://github.com/ops-universe/privacyOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2238,11 +2286,11 @@
         "lightAccent": "#7e1b7a",
         "darkBackground": "#2d162c",
         "darkAccent": "#eb98e8",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable auditOps capability for AI engineering teams.",
       "functionalScope": [
         "Audit event contracts, integrity and evidence export"
@@ -2263,7 +2311,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2289,10 +2337,12 @@
       "websiteUrl": "https://ops-universe.github.io/auditOps/",
       "documentationUrl": "https://github.com/ops-universe/auditOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2306,11 +2356,11 @@
         "lightAccent": "#5b7b1a",
         "darkBackground": "#252d16",
         "darkAccent": "#cfeb98",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable riskOps capability for AI engineering teams.",
       "functionalScope": [
         "Risk registers, classifications and decision evidence"
@@ -2331,7 +2381,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2357,10 +2407,12 @@
       "websiteUrl": "https://ops-universe.github.io/riskOps/",
       "documentationUrl": "https://github.com/ops-universe/riskOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2374,11 +2426,11 @@
         "lightAccent": "#1b407e",
         "darkBackground": "#161e2d",
         "darkAccent": "#98b7eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable redTeamOps capability for AI engineering teams.",
       "functionalScope": [
         "Authorized adversarial test campaigns and findings"
@@ -2406,7 +2458,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2432,10 +2484,12 @@
       "websiteUrl": "https://ops-universe.github.io/redTeamOps/",
       "documentationUrl": "https://github.com/ops-universe/redTeamOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2449,11 +2503,11 @@
         "lightAccent": "#7e1b23",
         "darkBackground": "#2d1617",
         "darkAccent": "#eb989f",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable supplyChainOps capability for AI engineering teams.",
       "functionalScope": [
         "Dependency provenance, SBOM and artifact verification"
@@ -2474,7 +2528,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2500,10 +2554,12 @@
       "websiteUrl": "https://ops-universe.github.io/supplyChainOps/",
       "documentationUrl": "https://github.com/ops-universe/supplyChainOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2517,11 +2573,11 @@
         "lightAccent": "#1b7e30",
         "darkBackground": "#162d1a",
         "darkAccent": "#98ebaa",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable testOps capability for AI engineering teams.",
       "functionalScope": [
         "Test orchestration, fixtures and failure reproduction"
@@ -2542,7 +2598,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2568,10 +2624,12 @@
       "websiteUrl": "https://ops-universe.github.io/testOps/",
       "documentationUrl": "https://github.com/ops-universe/testOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2585,11 +2643,11 @@
         "lightAccent": "#4d1b7e",
         "darkBackground": "#21162d",
         "darkAccent": "#c298eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable benchmarkOps capability for AI engineering teams.",
       "functionalScope": [
         "Repeatable benchmark suites and comparison manifests"
@@ -2617,7 +2675,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2643,10 +2701,12 @@
       "websiteUrl": "https://ops-universe.github.io/benchmarkOps/",
       "documentationUrl": "https://github.com/ops-universe/benchmarkOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2660,11 +2720,11 @@
         "lightAccent": "#7e6a1b",
         "darkBackground": "#2d2816",
         "darkAccent": "#ebda98",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable feedbackOps capability for AI engineering teams.",
       "functionalScope": [
         "Feedback collection, categorization and triage"
@@ -2685,7 +2745,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2711,10 +2771,12 @@
       "websiteUrl": "https://ops-universe.github.io/feedbackOps/",
       "documentationUrl": "https://github.com/ops-universe/feedbackOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2728,11 +2790,11 @@
         "lightAccent": "#1b757e",
         "darkBackground": "#162b2d",
         "darkAccent": "#98e4eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable learningOps capability for AI engineering teams.",
       "functionalScope": [
         "Feedback-driven improvement proposals and evaluation gates"
@@ -2766,7 +2828,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2792,10 +2854,12 @@
       "websiteUrl": "https://ops-universe.github.io/learningOps/",
       "documentationUrl": "https://github.com/ops-universe/learningOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2809,11 +2873,11 @@
         "lightAccent": "#7e1b58",
         "darkBackground": "#2d1624",
         "darkAccent": "#eb98cc",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable simulationOps capability for AI engineering teams.",
       "functionalScope": [
         "Scenario simulation, replay and synthetic environments"
@@ -2834,7 +2898,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2860,10 +2924,12 @@
       "websiteUrl": "https://ops-universe.github.io/simulationOps/",
       "documentationUrl": "https://github.com/ops-universe/simulationOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2877,11 +2943,11 @@
         "lightAccent": "#3b7e1b",
         "darkBackground": "#1d2d16",
         "darkAccent": "#b3eb98",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable syntheticOps capability for AI engineering teams.",
       "functionalScope": [
         "Synthetic dataset generation, constraints and provenance"
@@ -2909,7 +2975,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -2935,10 +3001,12 @@
       "websiteUrl": "https://ops-universe.github.io/syntheticOps/",
       "documentationUrl": "https://github.com/ops-universe/syntheticOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -2952,11 +3020,11 @@
         "lightAccent": "#1b1e7e",
         "darkBackground": "#16162d",
         "darkAccent": "#989beb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable gatewayOps capability for AI engineering teams.",
       "functionalScope": [
         "Model API gateway, traffic policy and routing adapters"
@@ -2984,7 +3052,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -3010,10 +3078,12 @@
       "websiteUrl": "https://ops-universe.github.io/gatewayOps/",
       "documentationUrl": "https://github.com/ops-universe/gatewayOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -3031,7 +3101,7 @@
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable deployOps capability for AI engineering teams.",
       "functionalScope": [
         "Deployment plans, rollout and rollback adapters"
@@ -3052,7 +3122,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -3078,10 +3148,12 @@
       "websiteUrl": "https://ops-universe.github.io/deployOps/",
       "documentationUrl": "https://github.com/ops-universe/deployOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -3095,11 +3167,11 @@
         "lightAccent": "#1b7e51",
         "darkBackground": "#162d22",
         "darkAccent": "#98ebc6",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable costOps capability for AI engineering teams.",
       "functionalScope": [
         "Usage metering, cost estimates and budget signals"
@@ -3120,7 +3192,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -3146,10 +3218,12 @@
       "websiteUrl": "https://ops-universe.github.io/costOps/",
       "documentationUrl": "https://github.com/ops-universe/costOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -3163,11 +3237,11 @@
         "lightAccent": "#6e1b7e",
         "darkBackground": "#29162d",
         "darkAccent": "#de98eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable paymentOps capability for AI engineering teams.",
       "functionalScope": [
         "Payment intent and reconciliation contracts"
@@ -3188,7 +3262,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -3214,10 +3288,12 @@
       "websiteUrl": "https://ops-universe.github.io/paymentOps/",
       "documentationUrl": "https://github.com/ops-universe/paymentOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -3231,11 +3307,11 @@
         "lightAccent": "#6b7719",
         "darkBackground": "#2a2d16",
         "darkAccent": "#e1eb98",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable registryOps capability for AI engineering teams.",
       "functionalScope": [
         "Artifact metadata, versions and provenance registry"
@@ -3256,7 +3332,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -3282,10 +3358,12 @@
       "websiteUrl": "https://ops-universe.github.io/registryOps/",
       "documentationUrl": "https://github.com/ops-universe/registryOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -3299,11 +3377,11 @@
         "lightAccent": "#1b547e",
         "darkBackground": "#16232d",
         "darkAccent": "#98c8eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable marketplaceOps capability for AI engineering teams.",
       "functionalScope": [
         "Catalog discovery, publisher metadata and compatibility"
@@ -3331,7 +3409,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -3357,10 +3435,12 @@
       "websiteUrl": "https://ops-universe.github.io/marketplaceOps/",
       "documentationUrl": "https://github.com/ops-universe/marketplaceOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -3374,11 +3454,11 @@
         "lightAccent": "#7e1b37",
         "darkBackground": "#2d161c",
         "darkAccent": "#eb98b0",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable connectorOps capability for AI engineering teams.",
       "functionalScope": [
         "External service adapter schemas and scoped transport"
@@ -3399,7 +3479,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -3425,10 +3505,12 @@
       "websiteUrl": "https://ops-universe.github.io/connectorOps/",
       "documentationUrl": "https://github.com/ops-universe/connectorOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -3442,11 +3524,11 @@
         "lightAccent": "#1b7e1b",
         "darkBackground": "#162d16",
         "darkAccent": "#98eb99",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable codeOps capability for AI engineering teams.",
       "functionalScope": [
         "Code change proposals, test evidence and review handoff"
@@ -3474,7 +3556,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -3500,10 +3582,12 @@
       "websiteUrl": "https://ops-universe.github.io/codeOps/",
       "documentationUrl": "https://github.com/ops-universe/codeOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -3517,11 +3601,11 @@
         "lightAccent": "#381b7e",
         "darkBackground": "#1c162d",
         "darkAccent": "#b198eb",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable voiceOps capability for AI engineering teams.",
       "functionalScope": [
         "Speech input/output adapters and session boundaries"
@@ -3542,7 +3626,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -3568,10 +3652,12 @@
       "websiteUrl": "https://ops-universe.github.io/voiceOps/",
       "documentationUrl": "https://github.com/ops-universe/voiceOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     },
     {
@@ -3585,11 +3671,11 @@
         "lightAccent": "#7e551b",
         "darkBackground": "#2d2316",
         "darkAccent": "#ebc998",
-        "status": "proposed"
+        "status": "registered"
       },
       "logoReference": "website-react/public/logo.svg",
       "iconReference": "website-react/public/favicon.svg",
-      "assetStatus": "unverified",
+      "assetStatus": "verified",
       "vision": "Provide a bounded, interoperable multimodalOps capability for AI engineering teams.",
       "functionalScope": [
         "Typed image, audio and text input/output composition"
@@ -3617,7 +3703,7 @@
         }
       ],
       "priority": "P2",
-      "maturity": "Planned",
+      "maturity": "Scaffolded",
       "implementationPhases": [
         "Scaffold and smoke test",
         "Define product-specific contract and threat model",
@@ -3643,10 +3729,12 @@
       "websiteUrl": "https://ops-universe.github.io/multimodalOps/",
       "documentationUrl": "https://github.com/ops-universe/multimodalOps/tree/main/docs",
       "verificationEvidence": {
-        "repository": "pending",
+        "repository": "verified",
         "website": "pending",
         "documentation": "pending",
-        "releaseAuthorized": false
+        "releaseAuthorized": false,
+        "restrictedScaffoldReportSha256": "02d420957eef1aeeae48eeccbfddfeb98d554b7963e39f6c293dff0a4a915e38",
+        "scopeEvidence": "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"
       }
     }
   ]

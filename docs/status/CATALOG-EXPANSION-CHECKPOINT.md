@@ -1,6 +1,6 @@
 # Expansion checkpoint — 2026-11-29
 
-Authenticated inventory: 14 repositories, 13 public and blogOps private. All main branch responses reported protected=false; effective rulesets/required review settings remain unverified. No changes to existing products. Current exact-main workflow summaries were success; individual job logs and HTTP reachability not independently requalified in this checkpoint.
+Authenticated inventory: 14 repositories, 13 public and one restricted non-product repository. All main branch responses reported protected=false; effective rulesets/required review settings remain unverified. No changes to existing products. Current exact-main workflow summaries were success; individual job logs and HTTP reachability not independently requalified in this checkpoint.
 
 | Repo | Exact main | Successful runs |
 |---|---|---|
@@ -17,7 +17,6 @@ Authenticated inventory: 14 repositories, 13 public and blogOps private. All mai
 | mcpOps | [fdeeec7f8eeea07cbe10458f9a37d2faa54f6525](https://github.com/ops-universe/mcpOps/commit/fdeeec7f8eeea07cbe10458f9a37d2faa54f6525) | [46165353146](https://github.com/ops-universe/mcpOps/actions/runs/46165353146), [46165353356](https://github.com/ops-universe/mcpOps/actions/runs/46165353356) |
 | workflowOps | [33557e1bae639443e8a0e23ab86c5504dddd18e8](https://github.com/ops-universe/workflowOps/commit/33557e1bae639443e8a0e23ab86c5504dddd18e8) | [46165374558](https://github.com/ops-universe/workflowOps/actions/runs/46165374558), [46165374929](https://github.com/ops-universe/workflowOps/actions/runs/46165374929) |
 | dataOps | [13722a23fbe4f2064ba537dd1a0910c4c5a8dee0](https://github.com/ops-universe/dataOps/commit/13722a23fbe4f2064ba537dd1a0910c4c5a8dee0) | [46165454612](https://github.com/ops-universe/dataOps/actions/runs/46165454612), [46165455052](https://github.com/ops-universe/dataOps/actions/runs/46165455052) |
-| blogOps | [de838b6d8a8e4c890a0ed91cd2928f60a9470696](https://github.com/ops-universe/blogOps/commit/de838b6d8a8e4c890a0ed91cd2928f60a9470696) | [46198675341](https://github.com/ops-universe/blogOps/actions/runs/46198675341) |
 
 ## Shared infrastructure initial audit
 

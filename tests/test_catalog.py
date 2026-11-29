@@ -51,3 +51,24 @@ class CatalogTests(unittest.TestCase):
 
     def test_release_not_authorized(self):
         self.reject(lambda c: c["products"][0].update(maturity="Developer Preview"))
+
+    def test_restricted_scaffold_missing_attestation(self):
+        self.reject(lambda c: c["products"][7]["verificationEvidence"].pop("restrictedScaffoldReportSha256"))
+
+    def test_restricted_scaffold_never_exposes_private_commit(self):
+        self.reject(lambda c: c["products"][7]["verificationEvidence"].update(commitSha="a" * 40))
+
+    def test_restricted_scaffold_never_authorizes_release(self):
+        self.reject(lambda c: c["products"][7]["verificationEvidence"].update(releaseAuthorized=True))
+
+    def test_restricted_scaffold_never_exposes_unverified_website(self):
+        self.reject(lambda c: c["products"][7]["verificationEvidence"].update(website="verified"))
+
+    def test_restricted_scaffold_links_omitted(self):
+        text = render(self.catalog)
+        for p in self.catalog["products"]:
+            if p["verificationEvidence"].get("restrictedScaffoldReportSha256"):
+                self.assertNotIn("[" + p["name"] + "](", text)
+
+    def test_restricted_scaffold_inconsistent_digest(self):
+        self.reject(lambda c: c["products"][7]["verificationEvidence"].update(restrictedScaffoldReportSha256="a" * 64))

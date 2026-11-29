@@ -356,6 +356,11 @@
               "scopeEvidence": {
                 "type": "string",
                 "pattern": "^https://"
+              },
+              "restrictedScaffoldReportSha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$",
+                "description": "Digest of owner-only exact-main scaffold audit. Not public independent verification; valid only for Scaffolded non-public products."
               }
             }
           }
