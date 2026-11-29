@@ -23,6 +23,7 @@ def validate(catalog):
         if len({p[field].casefold() for p in products}) != 51:
             raise ValueError("duplicate " + field)
     by_id = {p["id"]: p for p in products}
+    restricted_digests = set()
     for p in products:
         if p["id"] != p["name"].lower():
             raise ValueError("unstable product identifier")
@@ -30,7 +31,15 @@ def validate(catalog):
             if d not in by_id or d == p["id"]:
                 raise ValueError("unknown or self dependency")
         ev = p["verificationEvidence"]
-        if p["maturity"] == "Planned":
+        restricted = ev.get("restrictedScaffoldReportSha256")
+        if restricted:
+            restricted_digests.add(restricted)
+            if (p["maturity"] != "Scaffolded" or ev["repository"] != "verified"
+                or ev["website"] != "pending" or ev["documentation"] != "pending"
+                or ev["releaseAuthorized"] or any(k in ev for k in ("commitSha", "coreRun", "websiteRun"))
+                or ev.get("scopeEvidence") != "https://github.com/ops-universe/ops-standards/blob/main/docs/status/SCAFFOLD-EXPANSION.md"):
+                raise ValueError("restricted scaffold attestation cannot confer release or disclose private evidence")
+        elif p["maturity"] == "Planned":
             if ev["repository"] != "pending" or ev["releaseAuthorized"]:
                 raise ValueError("planned product has incompatible evidence")
         else:
@@ -42,6 +51,8 @@ def validate(catalog):
         if p["maturity"] in ("Developer Preview", "Production ready"):
             if not ev["releaseAuthorized"] or ev["website"] != "verified":
                 raise ValueError("release authorization and verified website required")
+    if len(restricted_digests) > 1:
+        raise ValueError("inconsistent restricted acceptance report digest")
     active, done = set(), set()
     def visit(node):
         if node in active:
@@ -57,12 +68,12 @@ def validate(catalog):
         visit(node)
 
 def render(catalog):
-    lines = ["# Ops Universe product catalog", "", "Generated from ops-catalog.json; do not edit manually.", "", "Planned URLs are reserved identifiers, not active links. Candidate projects and contracts are unassessed proposals.", ""]
+    lines = ["# Ops Universe product catalog", "", "Generated from ops-catalog.json; do not edit manually.", "", "Reserved and restricted repository URLs are identifiers, not active links. Restricted scaffold status is owner-attested, not independently publicly verifiable. Candidate projects and contracts are unassessed proposals.", ""]
     for group in catalog["categories"]:
         lines.extend(["## " + group["name"], "", "| Product | Scope | Maturity |", "| --- | --- | --- |"])
         for p in catalog["products"]:
             if p["category"] == group["name"]:
-                label = p["name"] if p["verificationEvidence"]["repository"] != "verified" else "[" + p["name"] + "](" + p["repositoryUrl"] + ")"
+                label = p["name"] if p["verificationEvidence"]["repository"] != "verified" or p["verificationEvidence"].get("restrictedScaffoldReportSha256") else "[" + p["name"] + "](" + p["repositoryUrl"] + ")"
                 lines.append("| " + label + " | " + p["description"] + " | " + p["maturity"] + " |")
         lines.append("")
     return "\n".join(lines) + "\n"
